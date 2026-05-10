@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Rafik Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--  NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03"
+                aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand" href="#">Navbar</a>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#contact-section">Contacts</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <label class="switch">
+                        <input type="checkbox" id="mode-toggle">
+                        <span class="slider"></span>
+                    </label>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    <section class="hero text-center p-5 bg-light">
+
+        <div class="card p-4 mx-auto" style="max-width: 410px;">
+            <h1>Hello, I'm Rafik</h1>
+            <img src="rafik.jpeg" alt="Graduation Hat" width="300" class="mt-4">
+            <p>Aspiring Web Developer & Student</p>
+
+        </div>
+
+
+        <!-- <button class="btn btn-primary mt-3">Contact Me</button> -->
+
+    </section>
+
+
+
+    <section id="about" class="about-section">
+        <div class="container">
+
+            <div class="about-content">
+
+                <!-- Image Side -->
+                <div class="about-image">
+
+                    <!-- Decorative Circle -->
+                    <div class="circle-bg"></div>
+
+                    <!-- Main Image -->
+                    <img src="ABOUT ME.jpeg" alt="Rafik's Photo" width="300">
+
+                    <!-- Floating Badge -->
+                    <div class="about-badge">
+                        Future Web Developer 🚀
+                    </div>
+
+                </div>
+
+                <!-- Text Side -->
+                <div class="about-text">
+
+                    <!-- Small Title -->
+                    <span class="section-tag">GET TO KNOW ME</span>
+
+                    <h2>About Me</h2>
+
+                    <p>
+                        Hello! I'm <span class="highlight">Rafik BEN MEKKI</span>, a 9th-grade student and passionate
+                        future web developer based in Tunisia. I enjoy creating clean, functional, and user-friendly
+                        websites that bring ideas to life.
+                    </p>
+
+                    <p>
+                        My journey into coding started with curiosity, and today I continue learning and improving my
+                        skills in HTML, CSS, and JavaScript to build modern and creative web experiences.
+                    </p>
+
+                    <!-- Skills -->
+                    <div class="skills">
+
+                        <div class="skill-card">HTML</div>
+
+                        <div class="skill-card">CSS</div>
+
+                        <div class="skill-card">JavaScript</div>
+
+                        <div class="skill-card">Responsive Design</div>
+
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="about-buttons">
+
+                        <a href="#contact" class="btn-cv">
+                            Download CV
+                        </a>
+
+                        <a href="#projects" class="btn-projects">
+                            View Projects
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="timeline">
+            <div class="project-item">
+                <h3 class="project-name">Personal Portfolio Website</h3>
+                <span class="project-date">2026</span>
+                <p class="project-desc">
+                    Designed and developed a responsive personal portfolio using HTML, CSS, Bootstrap, and JavaScript.
+                </p>
+            </div>
+
+            <div class="project-item">
+                <h3 class="project-name">Learning Web Development</h3>
+                <span class="project-date">2025 - Present</span>
+                <p class="project-desc">
+                    Continuously improving skills in front-end development and creating interactive web interfaces.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-section">
+        <div class="contact-container">
+            <h2>Contact me</h2>
+            <p class="subtitle">I typically respond within 24 hours</p>
+
+            <form id="my-form" action="https://formspree.io/f/mdabplva" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>FIRST NAME</label>
+                        <input type="text" name="firstname" placeholder="Please enter first name..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>LAST NAME</label>
+                        <input type="text" name="lastname" placeholder="Please enter last name..." required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>EMAIL</label>
+                        <input type="email" name="email" placeholder="Please enter email..." required>
+                    </div>
+                    <div class="form-group">
+                        <label>PHONE NUMBER</label>
+                        <input type="tel" name="phone" placeholder="Please enter phone number...">
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>WHAT DO YOU HAVE IN MIND</label>
+                    <textarea name="message" rows="5" placeholder="Please enter query..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+
+                <p id="status" style="margin-top: 15px; font-weight: bold;"></p>
+            </form>
+        </div>
+    </section>
+
+
+
+    <script src="javascript.js"></script>

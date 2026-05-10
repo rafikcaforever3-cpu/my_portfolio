@@ -1,0 +1,511 @@
+img {
+    width: 300px;        
+    height: 300px;    
+    object-fit: cover;   
+    border-radius: 15px;  
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+}
+
+.navbar {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+section {
+  padding: 80px 20px;
+}
+  
+
+.home h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.home p {
+  font-size: 20px;
+  color: #23b100;
+}
+
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+.contact p {
+  font-size: 18px;
+  margin: 5px;
+}
+
+.hero {
+    background-image: url("background.png");
+    background-size: 450px;
+    background-repeat: repeat;
+}
+
+.hero {
+    background-image: url("background.png");
+    background-size: 180px;
+    background-repeat: repeat;
+
+    padding: 40px;
+}
+
+
+.hero {
+    background-image: url("background.png");
+    background-size: 200px;
+    background-repeat: repeat;
+
+    padding: 40px;
+}
+
+.card {
+  border: 3px solid #2bb3a3;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+}
+
+
+#projects {
+    padding: 50px;
+    background-color: #f9f9f9; /* walla ay lon t-heb 3lih */
+    font-family: sans-serif;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #007bff; /* akel el khtit taht kelmet Projects */
+    display: inline-block;
+}
+
+.timeline {
+    border-left: 2px solid #007bff; /* El khat el vertical */
+    margin-left: 20px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.project-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+
+.project-item::before {
+    content: '';
+    position: absolute;
+    left: -41px; /* bech iji s7i7 fouq el khat */
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: #007bff;
+    border-radius: 50%;
+    border: 3px solid white; /* bech ya3ml fazet el espace binha w-bin el khat */
+}
+
+.project-name {
+    margin: 0;
+    font-size: 20px;
+    color: #333;
+}
+
+.project-date {
+    display: block;
+    color: #007bff;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.project-desc {
+    color: #666;
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+
+/* 
+/* Background  */
+#contact-section {
+    background: linear-gradient(135deg, #0F172A 0%, #1D4ED8 50%, #F8FAFC 50%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+}
+
+/*  card */
+.contact-container {
+    background: #1E293B;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+/* Titles */
+h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #F8FAFC;
+}
+
+.subtitle {
+    color: #94A3B8;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    color: #CBD5E1;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+/* Inputs */
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background-color: #334155;
+    color: #F8FAFC;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+/* Button Submit */
+.submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #2563EB, #1D4ED8);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+/* Hover button */
+.submit-btn:hover {
+    background: linear-gradient(135deg, #1D4ED8, #2563EB);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* About Section */
+.about-section {
+    background: linear-gradient(135deg, #0F172A, #1E3A8A);
+    padding: 100px 20px;
+    overflow: hidden;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Flex Layout */
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+/* Image Side */
+.about-image {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+/* Decorative Circle */
+.circle-bg {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    background: rgba(59,130,246,0.2);
+    border-radius: 50%;
+    filter: blur(20px);
+    z-index: 0;
+}
+
+/* Image */
+.about-image img {
+    position: relative;
+    z-index: 2;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    transition: 0.4s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.04) rotate(-1deg);
+}
+
+/* Floating Badge */
+.about-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    background: #2563EB;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 3;
+    box-shadow: 0 10px 20px rgba(37,99,235,0.4);
+}
+
+/* Text Side */
+.about-text {
+    flex: 1;
+    color: white;
+}
+
+/* Small Tag */
+.section-tag {
+    color: #60A5FA;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+/* Title */
+.about-text h2 {
+    font-size: 52px;
+    margin: 15px 0 25px;
+}
+
+/* Paragraphs */
+.about-text p {
+    color: #CBD5E1;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Highlight Name */
+.highlight {
+    color: #60A5FA;
+    font-weight: bold;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+/* Skill Cards */
+.skill-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 12px 18px;
+    border-radius: 12px;
+    color: #E2E8F0;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    background: #2563EB;
+    transform: translateY(-3px);
+}
+
+/* Buttons */
+.about-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Main Button */
+.btn-cv {
+    background: linear-gradient(135deg, #2563EB, #3B82F6);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(37,99,235,0.4);
+}
+
+.btn-cv:hover {
+    transform: translateY(-3px);
+}
+
+/* Secondary Button */
+.btn-projects {
+    border: 2px solid #3B82F6;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-projects:hover {
+    background: #2563EB;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-buttons {
+        justify-content: center;
+    }
+
+    .skills {
+        justify-content: center;
+    }
+
+    .about-text h2 {
+        font-size: 40px;
+    }
+
+    .about-image img {
+        width: 260px;
+    }
+
+    .circle-bg {
+        width: 260px;
+        height: 260px;
+    }
+}
+
+
+
+
+/* Alwen el Light Mode (Asliyin) */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --card-bg: #f4f4f4;
+}
+
+/* Alwen el Dark Mode (Ki n-zidou el class 'dark-mode') */
+.dark-mode {
+  --bg-color: #1a1a1a;
+  --text-color: #f4f4f4;
+  --card-bg: #2d2d2d;
+}
+
+/* Testa3mel el variables hathi f-west el CSS mte3ek */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s; /* bech el tabdil iji smooth */
+}
+
+.contact-container, .project-item {
+  background-color: var(--card-bg);
+}
+
+/* --- Style mta3 el Bouton (Toggle) --- */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input { opacity: 0; width: 0; height: 0; }
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ccc;
+  border-radius: 34px;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px; width: 16px;
+  left: 4px; bottom: 4px;
+  background-color: white;
+  border-radius: 50%;
+  transition: .4s;
+}
+
+input:checked + .slider { background-color: #2196F3; }
+input:checked + .slider:before { transform: translateX(26px); }
